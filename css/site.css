@@ -98,13 +98,13 @@ section[id] { scroll-margin-top: 1.5rem; }
 .note { margin-top: .7rem; min-height: 3.1em; max-width: 44em; }
 
 /* The remote is drawn to scale: every length is in millimetres times --mm. */
-.remote { --mm: calc(var(--rw) / 50); position: relative; width: var(--rw); height: calc(142 * var(--mm)); border-radius: calc(12 * var(--mm));
+.remote { --mm: calc(var(--rw) / 50); position: relative; width: var(--rw); height: calc(145 * var(--mm)); border-radius: calc(12 * var(--mm));
   background: linear-gradient(90deg, #a5a197, #99958b 6%, #97938a 94%, #7d796f); box-shadow: 0 calc(5 * var(--mm)) calc(9 * var(--mm)) calc(-2 * var(--mm)) var(--shade), inset 0 0 0 1px rgb(255 255 255 / .12); }
 .plate { position: absolute; inset: calc(1.9 * var(--mm)); border-radius: calc(10.1 * var(--mm)); background: #191a1e; box-shadow: 0 0 0 calc(.18 * var(--mm)) #060607; }
 .slider { position: absolute; right: calc(-.7 * var(--mm)); top: calc(14.7 * var(--mm)); width: calc(2 * var(--mm)); height: calc(5.4 * var(--mm)); border-radius: calc(.5 * var(--mm)); z-index: -1;
   background: repeating-linear-gradient(#e0581c 0 calc(.8 * var(--mm)), #b6420e calc(.8 * var(--mm)) calc(1.35 * var(--mm))); }
 .remote { isolation: isolate; }
-.led { position: absolute; left: calc(23.8 * var(--mm)); top: calc(2.9 * var(--mm)); width: calc(2.4 * var(--mm)); aspect-ratio: 1; border-radius: 50%; background: #9b9a97; }
+.led { position: absolute; left: calc(23.8 * var(--mm)); top: calc(39.3 * var(--mm)); width: calc(2.4 * var(--mm)); aspect-ratio: 1; border-radius: 50%; background: #9b9a97; }
 .led[data-led="white"] { background: #fff; box-shadow: 0 0 calc(2.4 * var(--mm)) calc(.6 * var(--mm)) rgb(255 255 255 / .75); }
 .led[data-led="green"] { background: #4fe07a; box-shadow: 0 0 calc(2.6 * var(--mm)) calc(.8 * var(--mm)) rgb(79 224 122 / .7); }
 .led[data-led="red"] { background: #ff5a45; box-shadow: 0 0 calc(2.6 * var(--mm)) calc(.8 * var(--mm)) rgb(255 90 69 / .7); }
@@ -112,7 +112,7 @@ section[id] { scroll-margin-top: 1.5rem; }
 .cap { position: absolute; left: calc((var(--x) - var(--w) / 2) * var(--mm)); top: calc((var(--y) - var(--h) / 2) * var(--mm)); width: calc(var(--w) * var(--mm)); height: calc(var(--h) * var(--mm));
   border: 0; padding: 0; border-radius: calc(var(--r) * var(--mm)); color: #dcdbd7; background: linear-gradient(#50535a, #474a51);
   box-shadow: 0 0 0 calc(.2 * var(--mm)) #08080a, 0 calc(.5 * var(--mm)) calc(1 * var(--mm)) calc(.2 * var(--mm)) #000, inset 0 calc(.25 * var(--mm)) 0 rgb(255 255 255 / .09), inset 0 calc(-.35 * var(--mm)) 0 rgb(0 0 0 / .22); }
-.long { --w: 19.7; --h: 9.6; --r: 3.4; }
+.long { --w: 17.7; --h: 9.6; --r: 3.4; }
 .round { --w: 10.6; --h: 10.6; --r: 5.3; }
 .rocker { --w: 12.2; --h: 25.2; --r: 6.1; }
 .remote button { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
@@ -171,7 +171,7 @@ dt { font-weight: 600; }
 .sizes-text .small { margin-top: 1.7rem; }
 .size { display: grid; grid-template-columns: auto auto; column-gap: 14px; row-gap: 12px; }
 .size img { grid-column: 1; grid-row: 2; width: calc(50 * var(--unit)); filter: drop-shadow(0 14px 14px var(--shade)); }
-.size-long img { height: calc(192 * var(--unit)); } .size-short img { height: calc(142 * var(--unit)); }
+.size-long img { height: calc(199 * var(--unit)); } .size-short img { height: calc(145 * var(--unit)); }
 .dim { position: relative; color: var(--soft); font-size: .8125rem; line-height: 1; font-variant-numeric: tabular-nums; }
 .dim span { background: var(--band); position: relative; }
 .dim-w { grid-column: 1; grid-row: 1; text-align: center; padding-bottom: 2px; }
@@ -250,7 +250,7 @@ footer nav a { padding-block: .3rem; }
 }
 @media (max-width: 679px) {
   .hero { --rw: min(236px, 66vw); grid-template-columns: minmax(0, 1fr); padding-bottom: 0; row-gap: 20px; }
-  .remote-wrap { grid-column: 1; grid-row: auto; height: calc(var(--rw) / 50 * 88); overflow: hidden; display: flex; justify-content: center; padding-top: 4px; }
+  .remote-wrap { grid-column: 1; grid-row: auto; height: calc(var(--rw) / 50 * 91); overflow: hidden; display: flex; justify-content: center; padding-top: 4px; }
   .screen { margin-inline: calc(var(--edge) * -.4); }
   .sockets, .note { margin-inline: calc(var(--edge) * .4); }
   .sockets { font-size: .8125rem; margin-top: .8rem; }
